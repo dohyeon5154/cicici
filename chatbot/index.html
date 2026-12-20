@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>회사 규정 도우미</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-icon" aria-hidden="true">📘</div>
+      <div>
+        <h1>회사 규정 도우미</h1>
+        <p>인사 · 보안 · 행정 규정을 물어보세요</p>
+      </div>
+    </header>
+
+    <main id="chat" class="chat" aria-live="polite">
+      <div class="msg bot">
+        <div class="bubble">
+          안녕하세요! 회사 규정에 대해 궁금한 점을 물어보세요.<br />
+          등록된 규정을 바탕으로 답변해 드려요.
+        </div>
+      </div>
+
+      <div id="suggestions" class="suggestions">
+        <button type="button" class="chip">근무시간이 어떻게 되나요?</button>
+        <button type="button" class="chip">연차는 언제까지 신청해야 하나요?</button>
+        <button type="button" class="chip">비밀번호 규칙이 뭔가요?</button>
+        <button type="button" class="chip">출장비 정산 기한은?</button>
+      </div>
+    </main>
+
+    <form id="form" class="composer">
+      <textarea
+        id="input"
+        rows="1"
+        maxlength="500"
+        placeholder="규정에 대해 질문하세요 (Enter 전송, Shift+Enter 줄바꿈)"
+        aria-label="질문 입력"
+      ></textarea>
+      <button type="submit" id="sendBtn" class="send-btn" aria-label="보내기">보내기</button>
+    </form>
+    <p class="notice">답변은 AI가 등록된 규정을 바탕으로 만든 것이에요. 중요한 내용은 담당 부서에 확인하세요.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
